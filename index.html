@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>온누리 도서관</title>
+    <link rel="stylesheet" href="./css/slick.css">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header id="header">
+        <div class="container">
+            <header class="header clearfix">
+                <div class="header_menu">
+                    <a href="#">로그인</a>
+                    <a href="#">회원가입</a>
+                </div>
+                <h1 class="logo"><a href="#"><img src="./images/logo.png" alt="로고"></a></h1>
+                <nav class="nav">
+                    <ul class="clearfix">
+                        <li class="a"><a href="#">자료 검색</a>
+                            <ul class="submenu">
+                                <li><a href="#">스마트도서관</a></li>
+                                <li><a href="#">연속간행물 목록</a></li>
+                                <li><a href="#">비도서 목록</a></li>
+                                <li><a href="#">희망도서 신청</a></li>
+                                <li><a href="#">전자도서관</a></li>
+                            </ul>
+                        </li>
+                        <li class="b"><a href="#">프로그램</a>
+                            <ul class="submenu">
+                                <li><a href="#">도서관 일정</a></li>
+                                <li><a href="#">프로그램 및 행사</a></li>
+                                <li><a href="#">평생교육강좌</a></li>
+                                <li><a href="#">도서관 뉴스</a></li>
+                                <li><a href="#">동아리/독서회</a></li>
+                            </ul>
+                        </li>
+                        <li class="c"><a href="#">도서관안내</a>
+                            <ul class="submenu">
+                                <li><a href="#">도서관 현황</a></li>
+                                <li><a href="#">도서관 정책</a></li>
+                                <li><a href="#">이용안내</a></li>
+                                <li><a href="#">안전정보</a></li>
+                                <li><a href="#">오시는 길</a></li>
+                            </ul>
+                        </li>
+                        <li class="b"><a href="#">강좌 신청</a>
+                            <ul class="submenu">
+                                <li><a href="#">수강신청</a></li>
+                                <li><a href="#">접수현황</a></li>
+                                <li><a href="#">수강이력</a></li>
+                                <li><a href="#">FAQ</a></li>
+                                <li><a href="#">자료실</a></li>
+                            </ul>
+                        </li>
+                        <li class="a"><a href="#">내 서재</a>
+                            <ul class="submenu">
+                                <li><a href="#">내 서재</a></li>
+                                <li><a href="#">개인공지사항</a></li>
+                                <li><a href="#">신청내역</a></li>
+                                <li><a href="#">문의관리</a></li>
+                                <li><a href="#">회원정보</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="navbg"></div>
+            </header>
+        </div>
+    </header>
+    <section id="banner">
+        <div class="container">
+            <div class="banner">
+                <div><img src="./images/banner1.png" alt="배너1"></div>
+                <div><img src="./images/banner2.png" alt="배너2"></div>
+                <div><img src="./images/banner3.png" alt="배너3"></div>
+            </div>
+        </div>
+    </section>
+    <section id="contents">
+        <div class="container">
+            <section class="contents">
+                <article class="cont1">
+                    <div class="c1box1">
+                        <h2><a href="#">공지사항</a></h2>
+                        <ul>
+                            <li>
+                                <a href="#">[모집] 2025년 하반기 어린이 과학교실 부원 모집 안내</a>
+                                <span>2025-07-05</span>
+                            </li>
+                            <li>
+                                <a href="#">[성인] 7월 여름의 발견 ㅣ 그림책의 언어(북토크)</a>
+                                <span>2025-07-03</span>
+                            </li>
+                            <li>
+                                <a href="#">[어린이] 7월 여름의 발견 ㅣ 그림책은 어떻게 만들어질까?</a>
+                                <span>2025-07-03</span>
+                            </li>
+                            <li>
+                                <a href="#">[이벤트] 온누리 2배 대출이벤트 실시 안내</a>
+                                <span>2025-07-05</span>
+                            </li>
+                            <li>
+                                <a href="#">[가족] 7월 영화 상영 일정 안내</a>
+                                <span>2025-07-05</span>
+                            </li>
+                        </ul>
+                        <a href="#" title="더보기"><i class="fa-solid fa-circle-plus"></i></a>
+                    </div>
+                    <div class="c1box2">
+                        <div class="gallery_btn">
+                            <button class="play"><i class="fa-solid fa-play"></i></button>
+                            <button class="pause"><i class="fa-solid fa-pause"></i></button>
+                            <button class="prev"><i class="fa-solid fa-caret-left"></i></button>
+                            <button class="next"><i class="fa-solid fa-caret-right"></i></button>
+                        </div>
+                        <div class="gallery_img">
+                            <div><img src="./images/event1.png" alt="이벤트1"></div>
+                            <div><img src="./images/event2.png" alt="이벤트2"></div>
+                            <div><img src="./images/event3.png" alt="이벤트3"></div>
+                        </div>
+                    </div>
+                </article>
+                <article class="cont2">
+                    <div class="c2box1">
+                        <div class="tab_menu">
+                            <article class="tab_btn">
+                                <ul>
+                                    <li class="a active"><a href="#">사서 추천도서</a></li>
+                                    <li class="b"><a href="#">인기 도서</a></li>
+                                    <li class="c"><a href="#">신간 도서</a></li>
+                                </ul>
+                            </article>
+                            <article class="tab_cont">
+                                <div class="tcont1">
+                                    <ul>
+                                        <li><img src="./images/book1.png" alt="도서1"></li>
+                                        <li><img src="./images/book2.png" alt="도서2"></li>
+                                        <li><img src="./images/book3.png" alt="도서3"></li>
+                                        <li><img src="./images/book4.png" alt="도서4"></li>
+                                    </ul>
+                                </div>
+                                <div class="tcont2">
+                                    <ul>
+                                        <li><img src="./images/book5.png" alt="도서5"></li>
+                                        <li><img src="./images/book6.png" alt="도서6"></li>
+                                        <li><img src="./images/book7.png" alt="도서7"></li>
+                                        <li><img src="./images/book8.png" alt="도서8"></li>
+                                    </ul>
+                                </div>
+                                <div class="tcont3">
+                                    <ul>
+                                        <li><img src="./images/book9.png" alt="도서9"></li>
+                                        <li><img src="./images/book10.png" alt="도서10"></li>
+                                        <li><img src="./images/book11.png" alt="도서11"></li>
+                                        <li><img src="./images/book12.png" alt="도서12"></li>
+                                    </ul>
+                                </div>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="c2box2">
+                        <img src="./images/calender.png" alt="달력">
+                    </div>
+                    <div class="c2box3">
+                        <img src="./images/closing_day.png" alt="휴관일">
+                        <figcaption>
+                            <p>7월<br>휴관일</p>
+                        </figcaption>
+                    </div>
+                </article>
+                <article class="cont3">
+                    <div class="c3box1">
+                        <div class="search">
+                            <input type="text" id="text" class="input_text" name="search" onkeydown="enterSearch()">
+                            <input type="button" value="검색" class="button" onclick="myFunction()" />
+                        </div>
+                        <div class="s_menu">
+                            <ul>
+                                <li><a href="#">도서</a></li>
+                                <li><a href="#">비도서</a></li>
+                                <li><a href="#">간행물</a></li>
+                                <li><a href="#">스마트 도서 검색</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="c3box2">
+                        <h2>관련 사이트</h2>
+                        <ul class="clearfix">
+                            <li>
+                                <a href="#"></a>
+                                <span>전자도서관<span>
+                            </li>
+                            <li>
+                                <a href="#"></a>
+                                <span>전자사전<span>
+                            </li>
+                            <li>
+                                <a href="#"></a>
+                                <span>희망도서신청<span>
+                            </li>
+                            <li>
+                                <a href="#"></a>
+                                <span>자원봉사포털<span>
+                            </li>
+                        </ul>
+                    </div>
+                </article>
+                <article class="cont4">
+                    <div class="c4box1">
+                        <h2>문화 프로그램</h2>
+                        <div class="tab4_menu">
+                            <div class="tab4_btn">
+                                <ul>
+                                    <li class="active"><a href="#">전시회</a></li>
+                                    <li class="m"><a href="#">공연</a></li>
+                                </ul>
+                            </div>
+                            <div class="tab4_cont">
+                                <div class="t4cont1">
+                                    <ul>
+                                        <li>
+                                            <a href="#">
+                                                <figure class="front"><img src="./images/cont4-1.png" alt="전시회1"></figure>
+                                                <figure class="back a">
+                                                    <figcaption>
+                                                        <h3>글자의 깊이,1.5mm</h3>
+                                                        <p>전시기간:2025.07.01~07.27<br>
+                                                            전시장소: 서울역사박물관 1층
+                                                        </p>
+                                                    </figcaption>
+                                                </figure>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <figure class="front"><img src="./images/cont4-2.png" alt="전시회2"></figure>
+                                                <figure class="back b">
+                                                    <figcaption>
+                                                        <h3>모스플라이 개인전 <br>:I hate Grading </h3>
+                                                        <p>전시기간:2025.07.03~07.15<br>
+                                                            전시장소: 에코락갤러리
+                                                        </p>
+                                                    </figcaption>
+                                                </figure>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <figure class="front"><img src="./images/cont4-3.png" alt="전시회3"></figure>
+                                                <figure class="back c">
+                                                    <figcaption>
+                                                        <h3>금빛 흉터<br>: 금빛 치유</h3>
+                                                        <p>전시기간:2025.07.07~08.02<br>
+                                                            전시장소: 심산기념문화센터 B1
+                                                        </p>
+                                                    </figcaption>
+                                                </figure>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <figure class="front"><img src="./images/cont4-4.png" alt="전시회4"></figure>
+                                                <figure class="back d">
+                                                    <figcaption>
+                                                        <h3>앨리스 달튼 브라운<br>:잠시, 그리고 영원히 </h3>
+                                                        <p>전시기간:2025.06.13~09.20<br>
+                                                            전시장소: ALT1. 서울현대백화점
+                                                        </p>
+                                                    </figcaption>
+                                                </figure>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="t4cont2">
+                                    <ul>
+                                        <li>
+                                            <a href="#">
+                                                <figure class="front"><img src="./images/cont4-5.png" alt="공연1"></figure>
+                                                <figure class="back a">
+                                                    <figcaption>
+                                                        <h3>KBS 교향악단<br>제816회 정기연주회 </h3>
+                                                        <p>공연기간:2025.07.18~07.18<br>
+                                                            공연장소: 롯데 콘서트홀
+                                                        </p>
+                                                    </figcaption>
+                                                </figure>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <figure class="front"><img src="./images/cont4-6.png" alt="공연2"></figure>
+                                                <figure class="back b">
+                                                    <figcaption>
+                                                        <h3>앙상블 칸토 - 대구 </h3>
+                                                        <p>공연기간:2025.07.08~07.08<br>
+                                                            공연장소: 공간울림
+                                                        </p>
+                                                    </figcaption>
+                                                </figure>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <figure class="front"><img src="./images/cont4-7.png" alt="공연3"></figure>
+                                                <figure class="back c">
+                                                    <figcaption>
+                                                        <h3>매디슨 카운티의 다리 </h3>
+                                                        <p>공연기간:2025.05.01~07.13<br>
+                                                            공연장소: 광림아트센터 BBCH홀
+                                                        </p>
+                                                    </figcaption>
+                                                </figure>
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <a href="#">
+                                                <figure class="front"><img src="./images/cont4-5.png" alt="전시회4"></figure>
+                                                <figure class="back d">
+                                                    <figcaption>
+                                                        <h3>사랑은 비를 타고 </h3>
+                                                        <p>공연기간:2025.04.19~07.13<br>
+                                                            공연장소:백암아트홀
+                                                        </p>
+                                                    </figcaption>
+                                                </figure>
+                                            </a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </section>
+    <footer id="footer">
+        <div class="container">
+            <footer class="footer">
+                <div class="f_menu">
+                    <ul>
+                        <li><a href="#">정보공개알림</a></li>
+                        <li><a href="#">이용서비스헌장</a></li>
+                        <li><a href="#">이용규정</a></li>
+                        <li><a href="#">이메일무단수집거부</a></li>
+                        <li><a href="#">개인정보처리방침</a></li>
+                    </ul>
+                </div>
+                <div class="f_copy">
+                    <p>(우편번호 191919191) 안드로메다 태양계 소행성 BB14호 <br>
+                        포트폴리오 용도로만 사용됩니다 <br>
+                        Copyright © 2025 Onnuri Public Library. All Rights Reserved</p>
+                </div>
+                <select name="name" id="name">
+                    <option value="link">타기관 바로가기</option>
+                    <option value="total">통합도서관</option>
+                    <option value="cyber">전자도서관</option>
+                </select>
+            </footer>
+        </div>
+    </footer>
+    <div class="popup">
+        <img src="./images/popup1.png" alt="팝업창">
+        <a href="#" class="close">close</a>
+    </div>
+
+
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+    <script src="./script/slick.js"></script>
+    
+    <script>
+        //nav
+        $(".nav >ul >li").mouseover(function () {
+            $(".nav >ul >li").find(".submenu").stop().slideDown(200);
+            $(".navbg").stop().slideDown(200);
+        });
+        $(".nav >ul >li").mouseout(function () {
+            $(".nav >ul >li").find(".submenu").stop().slideUp(200);
+            $(".navbg").stop().slideUp(200);
+        });
+
+        //banner
+        $('.banner').slick({
+            infinite: true,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 4000,
+        });
+
+        //cont1_2
+        $('.gallery_img').slick({
+            infinite: true,
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            autoplay: true,
+            autoplaySpeed: 2000,
+            arrows: false,
+        });
+
+        $(".play").on("click", function () {
+            $(".gallery_img").slick('slickPlay')
+            $(".play").hide();
+            $(".pause").show();
+        });
+        $(".pause").on("click", function () {
+            $(".gallery_img").slick('slickPause')
+            $(".play").show();
+            $(".pause").hide();
+        });
+        $(".prev").on("click", function () {
+            $(".gallery_img").slick('slickPrev')
+        });
+        $(".next").on("click", function () {
+            $(".gallery_img").slick('slickNext')
+        });
+
+        //tab
+        const tabBtn = $(".tab_btn >ul >li");
+        const tabCont = $(".tab_cont >div");
+
+        tabCont.hide().eq(0).show();
+        tabBtn.click(function (e) {
+            e.preventDefault();
+            const target = $(this);
+            const index = target.index();
+            console.log(index)
+            tabCont.hide().eq(index).show();
+            tabBtn.removeClass("active");
+            target.addClass("active");
+        });
+
+        //search
+        function enterSearch() {
+            if (event.keyCode == 13) {
+                myFunction();
+            }
+        }
+        function myFunction() {
+            let x = document.getElementById("text").value;
+            window.location.href = "https://search.naver.com/search.naver?where=nexearch&sm=top_hty&fbm=0&ie=utf8&query=" + x;
+        }
+
+        //cont4_tab
+        const tab4Btn = $(".tab4_btn >ul >li");
+        const tab4Cont = $(".tab4_cont >div");
+
+        tab4Cont.hide().eq(0).show();
+        tab4Btn.click(function(e){
+            e.preventDefault();
+            const target = $(this);
+            const index = target.index();
+            tab4Cont.hide().eq(index).show();
+            tab4Btn.removeClass("active");
+            target.addClass("active");
+        });
+
+        //layer
+        $(".close").click(function(e){
+            e.preventDefault();
+            $(".popup").hide();
+        });
+    </script>
+</body>
+
+</html>
